@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/69baec5d-e88b-4079-a8b8-3b8b010307a1" width="400"/>
 <br>
-I'm currently a student at ASU studying Graphic Information Technology, focusing on Full-Stack Web Development.
+I'm currently a senior at ASU studying Graphic Information Technology, focusing on Full-Stack Web Development.
 <br>
 <br>
 <p align="center"><strong>Languages and Tools</strong></p>
