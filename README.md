@@ -17,7 +17,7 @@ I'm currently a senior at ASU studying Graphic Information Technology, focusing 
        <br>CSS
      </td>
       <td align="center" width="96">
-         <img src="http://www.w3.org/2000/svg" alt="icon" width="65" height="65" />
+         <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" alt="icon" width="65" height="65" />
        <br>JavaScript
      </td> <!--
       <td align="center" width="96">
