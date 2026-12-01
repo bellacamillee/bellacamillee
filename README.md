@@ -17,15 +17,15 @@ I'm currently a senior at ASU studying Graphic Information Technology, focusing 
        <br>CSS
      </td>
       <td align="center" width="96">
-         <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="65" height="65" />
+         <img src="http://www.w3.org/2000/svg" alt="icon" width="65" height="65" />
        <br>JavaScript
-     </td> 
+     </td> <!--
       <td align="center" width="96">
        <a href="#macropower-tech">
          <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="65" height="65" />
        </a>
        <br>Python
-     </td>
+     </td> -->
        <td align="center" width="96">
          <img src="https://4.bp.blogspot.com/-mNAYu8OwYOw/W82aXiapHYI/AAAAAAAAGkg/hjmq84D2Jj8RBp5l9rMNTk7n79KeuPw1QCEwYBhgL/s1600/InsistentSardonicAppaloosa-size_restricted.gif" width="48" height="48" alt="SQL" />
        <br>SQL
